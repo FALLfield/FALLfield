@@ -15,6 +15,7 @@ I previously worked on digital humans. I remain interested in sketch editing and
 ## Selected public work
 
 - [skills-collection](https://github.com/FALLfield/skills-collection) — agent skills for reference checking, video watching, thesis format checking, and LaTeX-to-Word conversion (MIT).
+- [FallArt](https://github.com/FALLfield/FallArt) — code-only replications of visual art styles: browser demos and replication notes (MIT for code).
 - [Personal site](https://fallfield.github.io/) — notes on graphics, HCI, and digital art.
 
 ## Contact
